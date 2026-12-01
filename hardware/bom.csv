@@ -1,20 +1,22 @@
-item_id,qty,category,candidate_or_spec,interface,phase,status,notes
-F01,1,chair chassis,"Commercial rated ergonomic chair core, exact SKU selected after fit study",Mechanical,0,Not selected,"Must retain vendor rating; no modifications before engineering review"
-F02,1,foundation,"Centered symmetric base and rear spine, engineered metal chassis",Mechanical,1,Concept only,"Load path, anti-tip and fatigue analysis required"
-F03,1 lot,gyroid panels,"Silicone elastomer removable lattice panels",Mechanical/cleaning,1,Concept only,"Silicone assumed; panels are not primary load-bearing structure in v0.2"
-S01,2,posture camera,"Luxonis OAK-D Lite candidate",USB to compute,1,Candidate,"Geometry/posture experiments only; no clinical inference"
-S02,2,wireless MCU,"Espressif ESP32-S3-WROOM-1 candidate",2.4 GHz Wi-Fi/BLE,1,Candidate,"Low-rate telemetry only; not medical grade; RF coexistence test required"
-S03,2,sensor pod,"Modality-specific optical module; KAT meaning and measurable signal unresolved",TBD,1,Blocked,"Do not procure until modality, exposure, accuracy and calibration requirements exist"
-S04,1 lot,calibration,"Target appropriate to selected sensor modality",Visual/optical,1,Not selected,"Vendor and traceability depend on sensor"
-C01,1,edge compute,"Raspberry Pi 5 candidate",USB 3/Wi-Fi/Ethernet,1,Candidate,"Local prototype controller; thermal/security assessment pending"
-C02,2,rail pod mounts,"Quick-release keyed mirrored mounts on T-slot or dovetail rail",Mechanical,1,Concept only,"Hand lock, witness scale, captive fastener"
-C03,1,carrier rail,"Rounded adjustable open arc with manual locks",Mechanical,1,Concept only,"No moving scan cycle in v0.2"
-C04,2,reflector carriage,"Passive curved reflector on manual X slide with captive lock",Mechanical,1,Concept only,"Curve/coating/aperture TBD; no automated scan movement"
-C05,1,low-back enclosure,"Ventilated serviceable compute bay, target envelope 220x150x65 mm",Mechanical/electrical,1,Concept only,"Dimension target, not final packaging"
-C06,2,armrest caddy,"Three-well removable dry organizer with washable liner",Mechanical,1,Concept only,"No liquid ports or tubing interface"
-C07,1,lower drawer,"Divided removable dry storage for sealed water/gel containers",Mechanical,1,Concept only,"No pump, dispense or feeding function"
-C08,2,phone holder,"Mechanical clamp; optional removable magnet puck",Mechanical,1,Candidate,"Use clamp by default; validate magnet compatibility before optional use"
-C09,1,leg support,"Adjustable mechanically locked leg/foot support",Mechanical,1,Concept only,"Pinch, range and egress reviews required"
-T01,as required,therapy-device stand,"Separate device-manufacturer/clinical-engineering-approved stand",Mechanical only,2,External only,"Clinical device not part of chair; no power/data/control/fluid interface"
-T02,as required,therapy device,"Select per patient's care plan and qualified care team",Standalone,2,External only,"No chair procurement recommendation or interoperability claim"
-P01,1 lot,bench safety,"Force gauge, displacement gauge, thermal logger, RF test support as risk plan requires",Measurement,2,To specify,"Qualified lab may supply instruments"
+item_id,qty,category,candidate_or_spec,interface,phase,status,notes,estimate_low_usd,estimate_high_usd,estimate_basis
+F01,1,chair chassis,"Commercial rated ergonomic chair core, exact SKU selected after fit study",Mechanical,0,Not selected,Must retain vendor rating; no modifications before engineering review,300,800,Rated chair core planning allowance
+F02,1,foundation,"Centered symmetric base and rear spine, engineered metal chassis",Mechanical,1,Concept only,"Load path, anti-tip and fatigue analysis required",500,1500,"Foundation, carrier rail, brackets, CNC as one lot"
+F03,1 lot,gyroid panels,Silicone elastomer removable lattice panels,Mechanical/cleaning,1,Concept only,Silicone assumed; panels are not primary load-bearing structure in v0.2,500,1800,"Silicone panels, mould/tooling, coupons and waste as one lot"
+S01,2,posture camera,Luxonis OAK-D Lite candidate,USB to compute,1,Candidate,Geometry/posture experiments only; no clinical inference,538,538,Two geometry cameras at $269 each; current vendor listing
+S02,2,wireless MCU,Espressif ESP32-S3-WROOM-1 candidate,2.4 GHz Wi-Fi/BLE,1,Candidate,Low-rate telemetry only; not medical grade; RF coexistence test required,26,34,Two dev boards at $13–$17 each; listing/reference price
+S03,2,sensor pod,Modality-specific optical module; KAT meaning and measurable signal unresolved,TBD,1,Blocked,"Do not procure until modality, exposure, accuracy and calibration requirements exist",,,KAT modality and module unresolved; not priced
+S04,1 lot,calibration,Target appropriate to selected sensor modality,Visual/optical,1,Not selected,Vendor and traceability depend on sensor,75,250,Calibration target planning allowance
+C01,1,edge compute,Raspberry Pi 5 candidate,USB 3/Wi-Fi/Ethernet,1,Candidate,Local prototype controller; thermal/security assessment pending,110,110,Raspberry Pi 5 4GB manufacturer list price reference
+C02,2,rail pod mounts,Quick-release keyed mirrored mounts on T-slot or dovetail rail,Mechanical,1,Concept only,"Hand lock, witness scale, captive fastener",,,Included in F02 rail/foundation allowance
+C03,1,carrier rail,Rounded adjustable open arc with manual locks,Mechanical,1,Concept only,No moving scan cycle in v0.2,,,Included in F02 rail/foundation allowance
+C04,2,reflector carriage,Passive curved reflector on manual X slide with captive lock,Mechanical,1,Concept only,Curve/coating/aperture TBD; no automated scan movement,200,600,Two passive reflector carriages/optics planning allowance
+C05,1,low-back enclosure,"Ventilated serviceable compute bay, target envelope 220x150x65 mm",Mechanical/electrical,1,Concept only,"Dimension target, not final packaging",150,450,Enclosure and low-voltage distribution allowance
+C06,2,armrest caddy,Three-well removable dry organizer with washable liner,Mechanical,1,Concept only,No liquid ports or tubing interface,40,120,Included in grouped removable accessories allowance
+C07,1,lower drawer,Divided removable dry storage for sealed water/gel containers,Mechanical,1,Concept only,"No pump, dispense or feeding function",30,100,Included in grouped removable accessories allowance
+C08,2,phone holder,Mechanical clamp; optional removable magnet puck,Mechanical,1,Candidate,Use clamp by default; validate magnet compatibility before optional use,30,100,Included in grouped removable accessories allowance
+C09,1,leg support,Adjustable mechanically locked leg/foot support,Mechanical,1,Concept only,"Pinch, range and egress reviews required",200,580,Included in grouped removable accessories allowance
+T01,as required,therapy-device stand,Separate device-manufacturer/clinical-engineering-approved stand,Mechanical only,2,External only,Clinical device not part of chair; no power/data/control/fluid interface,,,Excluded clinical engineering equipment
+T02,as required,therapy device,Select per patient's care plan and qualified care team,Standalone,2,External only,No chair procurement recommendation or interoperability claim,,,Excluded clinical equipment
+P01,1 lot,bench safety,"Force gauge, displacement gauge, thermal logger, RF test support as risk plan requires",Measurement,2,To specify,Qualified lab may supply instruments,,,Lab-supplied or separately quoted; excluded from prototype headline
+E01,1 lot,power/data,"USB-C power, microSD, hubs, cables, low-voltage connectors",Electrical/data,1,Allowance only,Interface and power design pending,100,250,One-lot planning allowance
+F04,1 lot,fabrication,"CNC setup, non-structural printing, finishing, and assembly fixtures",Mechanical,1,Allowance only,Quote after dimensioned drawings,500,1500,One-off outside-fabrication allowance

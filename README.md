@@ -40,6 +40,7 @@ The visual shows storage and accessory parking only. No infusion, catheter, feed
 | `docs/device-boundaries.md` | Boundaries for third-party clinical devices |
 | `hardware/bom.csv` | Staged bill of materials |
 | `docs/procurement.md` | Candidate modules and sourcing gates |
+| `docs/pricing-estimate.md` | Sourced prototype budget bands and allowances |
 | `docs/data-and-privacy.md` | Data model, export, and privacy decisions |
 | `docs/safety-and-scope.md` | Non-clinical scope and research gates |
 | `docs/roadmap.md` | Milestones and evidence gates |

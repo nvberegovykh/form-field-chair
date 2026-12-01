@@ -1,6 +1,6 @@
 # Procurement register
 
-This is a staged sourcing plan, not a verified shopping cart. Vendor availability, specifications, price, certifications, and support can change. Confirm each datasheet and intended use before purchase. No selected sensor has demonstrated cancer-screening performance.
+This is a staged sourcing plan, not a verified shopping cart. See the [prototype pricing estimate](pricing-estimate.md) for sourced reference prices and explicit fabrication allowances. Vendor availability, specifications, price, certifications, and support can change. Confirm each datasheet and intended use before purchase. No selected sensor has demonstrated cancer-screening performance.
 
 | Stage | Item | Candidate class / selection criteria | Qty | Status |
 | --- | --- | --- | ---: | --- |
@@ -9,7 +9,7 @@ This is a staged sourcing plan, not a verified shopping cart. Vendor availabilit
 | 1 | Rail stock | Aluminum extrusion or CNC plate; corrosion-resistant, documented section properties | 1 set | Size after envelope study |
 | 1 | Linear motion | Manual or low-speed guarded stage, end stops, hard limit switches, manual release | 1 | Compare after optical bench design |
 | 1 | Reflector / optics | Coated reflector or optical element specified by wavelength, curvature, surface quality | 1+ | **Unspecified** pending modality |
-| 1 | Posture / geometry camera | [Luxonis OAK-D Lite](https://docs.luxonis.com/hardware/products/OAK-D%20Lite) is one off-the-shelf stereo-depth candidate for seat-position and geometry experiments. It combines stereo monochrome cameras and a color camera over USB. Treat image capture as sensitive; test only with a calibration target first. It is not a cancer sensor. | 1 | Candidate only; verify field of view at intended close distance |
+| 1 | Posture / geometry camera | [Luxonis OAK-D Lite](https://docs.luxonis.com/hardware/products/OAK-D%20Lite) is one off-the-shelf stereo-depth candidate for seat-position and geometry experiments. It combines stereo monochrome cameras and a color camera over USB. Treat image capture as sensitive; test only with a calibration target first. It is not a cancer sensor. | 2 | Candidate only; verify field of view at intended close distance |
 | 1 | Low-rate wireless telemetry MCU | [Espressif ESP32-S3-WROOM-1](https://www.espressif.com/en/products/socs/esp32-s3/) is a commodity 2.4 GHz Wi-Fi / BLE module candidate for pod health, session markers, and small metadata packets | 2 | Development candidate only; not a medical-grade radio or validated sensor |
 | 1 | Sensor modules | Non-ionizing optical modules with raw-data access, fixed exposure controls, calibration support, documented interface, and vendor lifecycle info | 2–4 | **KAT definition required** |
 | 1 | Calibration targets | Traceable reflectance/color/geometry targets appropriate to chosen modality | 1 set | Select with sensor |
