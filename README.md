@@ -6,6 +6,9 @@
 
 ## Preview
 
+- **Live site:** https://nvberegovykh.github.io/form-field-chair/
+- **Repository:** https://github.com/nvberegovykh/form-field-chair
+
 The static landing page is `index.html`. The companion app demo is embedded in the page and runs entirely in the browser. It contains synthetic data only; session actions update local interface state and do not upload or persist health data.
 
 ## Concept at a glance
