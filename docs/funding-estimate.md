@@ -18,6 +18,20 @@
 
 A midpoint planning case is about **$27.5M gross**. ENERGY / FIELD is included as a contained research pilot only; no 2,700-unit Energy product production cost is available, and those units are excluded. Kickstarter's US fee is 5% plus payment processing of 3%–5%; exact charges depend on pledge mix and payment outcomes. This remains a pre-tax estimate and excludes some possible duties, sales tax, warranty/insurance reserves, cost overruns, and extra bands for backers above the baseline.
 
+
+## R&D and validation allowances
+
+| Workstream | Range | Scope examples |
+| --- | ---: | --- |
+| Wal.S materials and garment engineering | $250k–$600k | Gyroid material/process studies, fit and durability, wash/skin-contact testing |
+| Wal.K footwear | $350k–$800k | Fit, traction, fatigue, material and manufacturability studies |
+| Wal.P console | $450k–$1.00M | Electronics/mechanical design, firmware, compatibility and usability |
+| Form / Field chair + sensor platform | $800k–$2.00M | Human factors, rated structure, sensor modality, calibration, privacy/security and bench validation |
+| FS Field Band | $1.00M–$2.50M | Sensor/electronics, wearable comfort, battery, firmware, reliability, privacy and regulatory classification |
+| Shared quality, security, program and product/regulatory pathway | $500k–$1.30M | Cross-product quality plan, cybersecurity/privacy reviews, project delivery and specialist advice |
+
+These are planning allowances for design and validation; no clinical oncology screening capability is included or established. Regulatory classification and certification scope require specialist review and may change materially.
+
 ## Indicative campaign reward prices
 
 | Reward | Draft pledge |
