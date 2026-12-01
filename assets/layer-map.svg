@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 470" role="img" aria-labelledby="title desc">
+  <title id="title">FORM / FIELD research layer map</title>
+  <desc id="desc">Front-view seated silhouette with four neutral measurement layers and symmetric sensor-pod positions.</desc>
+  <rect width="620" height="470" fill="#edf0ea"/>
+  <g fill="none" stroke="#c3cbc2" stroke-width="2"><path d="M95 398H525"/><path d="M160 370V132Q160 52 310 52t150 80v238" stroke-dasharray="5 8"/></g>
+  <g fill="#d7ddd6" stroke="#9ba69b" stroke-width="2"><circle cx="310" cy="103" r="34"/><path d="M262 152Q310 132 358 152L382 272H238Z"/><path d="M260 165 206 276l22 12 67-94M360 165l54 111-22 12-67-94"/><path d="M258 272h104l21 110h-31l-42-76-42 76h-31z"/></g>
+  <g fill="#a9b8a6" fill-opacity=".74" stroke="#788b78" stroke-width="2"><path d="M263 155Q310 137 357 155l17 110H246z"/><path d="M280 131h60v29h-60z"/><path d="M255 164l-43 94 16 10 57-74M365 164l43 94-16 10-57-74"/><path d="M256 273h108l17 104h-29l-42-74-42 74h-29z"/></g>
+  <g stroke="#29382d" stroke-width="2" fill="#29382d"><rect x="147" y="203" width="26" height="38" rx="6"/><rect x="447" y="203" width="26" height="38" rx="6"/><circle cx="160" cy="222" r="5" fill="#a9b8a6" stroke="none"/><circle cx="460" cy="222" r="5" fill="#a9b8a6" stroke="none"/><rect x="294" y="286" width="32" height="35" rx="4" fill="#8da0da" stroke="#596b9c"/></g>
+  <g font-family="Arial,sans-serif" font-size="11" fill="#536156"><path d="M172 220h82M446 220h-72" stroke="#758575"/><text x="28" y="212">L sensor pod</text><text x="486" y="212">R sensor pod</text><path d="M326 302h82" stroke="#758575"/><text x="414" y="306">Low-back compute</text><path d="M365 186h114" stroke="#758575"/><text x="484" y="182">02 / SURFACE</text><path d="M338 122h140" stroke="#758575"/><text x="484" y="126">01 / POSITION</text><path d="M363 348h115" stroke="#758575"/><text x="484" y="352">03 / LOWER BODY</text></g>
+  <g font-family="monospace" font-size="10" letter-spacing="1" fill="#7b867c"><text x="30" y="438">FRONT ELEVATION · SCHEMATIC ONLY · NOT TO SCALE</text></g>
+</svg>

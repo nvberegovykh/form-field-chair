@@ -10,26 +10,68 @@
     "consent_protocol_id": null,
     "posture_protocol": "seated-neutral-v0",
     "garment_context": "not-recorded",
+    "protocol_revision": "layer-map-v0.2",
     "environment": {
       "ambient_temperature_c": null,
       "ambient_illuminance_lux": null
     }
   },
-  "device": {
-    "device_id": "demo-device",
-    "hardware_revision": "concept-0.1",
-    "firmware_revision": null,
-    "calibration_artifact_id": null,
-    "calibrated_at": null
-  },
+  "devices": [
+    {
+      "device_id": "left-pod-demo",
+      "module_role": "left",
+      "hardware_revision": "concept-0.2",
+      "firmware_revision": null,
+      "calibration_artifact_id": null,
+      "calibrated_at": null,
+      "pose_a0": null,
+      "wireless": {
+        "link_quality": null,
+        "packet_loss_fraction": null,
+        "time_offset_ms": null,
+        "reconnect_count": null
+      }
+    },
+    {
+      "device_id": "right-pod-demo",
+      "module_role": "right",
+      "hardware_revision": "concept-0.2",
+      "firmware_revision": null,
+      "calibration_artifact_id": null,
+      "calibrated_at": null,
+      "pose_a0": null,
+      "wireless": {
+        "link_quality": null,
+        "packet_loss_fraction": null,
+        "time_offset_ms": null,
+        "reconnect_count": null
+      }
+    }
+  ],
   "layers": [
     {
+      "layer_id": "L1",
       "region_code": "torso-front",
-      "coordinate_system": "device-local-v0",
+      "side": "center",
+      "coordinate_system": "chair-A0-v0",
       "coverage_fraction": null,
       "capture_status": "not-acquired",
       "signals": [],
-      "quality_flags": ["synthetic-example", "no-human-data"]
+      "capture_window": {
+        "started_at": null,
+        "ended_at": null,
+        "frame_rate_hz": null,
+        "integration_time_ms": null,
+        "exposure_setting": null,
+        "wavelength_or_band_nm": null
+      },
+      "quality": {
+        "motion_flag": null,
+        "calibration_pass": null,
+        "dropped_samples": null,
+        "timestamp_uncertainty_ms": null
+      },
+      "quality_flags": ["synthetic-example", "no-human-data", "not-a-clinical-measurement"]
     }
   ],
   "export": {

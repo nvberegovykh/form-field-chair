@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Manual reflector carriage detail</title><desc id="desc">Concept section view of a curved passive reflector on an X-axis slide adjacent to a sensor pod, with no powered scan motion.</desc>
+  <rect width="720" height="360" fill="#f3f5f0"/>
+  <path d="M80 282H640" stroke="#bfc7be" stroke-width="2"/>
+  <rect x="118" y="226" width="484" height="18" rx="5" fill="#46564a"/><path d="M140 235H580" stroke="#e5e9e3" stroke-width="2" stroke-dasharray="8 7"/>
+  <rect x="287" y="204" width="102" height="42" rx="7" fill="#a9b5a7" stroke="#5f705f" stroke-width="2"/><path d="M311 199q27-92 54 0" fill="#dbe1d9" stroke="#647764" stroke-width="5"/><path d="M338 105 338 199" stroke="#8b98c7" stroke-width="3" stroke-dasharray="6 5"/>
+  <rect x="497" y="104" width="78" height="70" rx="10" fill="#26362b"/><circle cx="536" cy="139" r="17" fill="#9aa8a0"/><circle cx="536" cy="139" r="6" fill="#e9eee8"/>
+  <path d="M286 267h104" stroke="#6e7d70" stroke-width="2"/><path d="M286 267l9-6v12zM390 267l-9-6v12z" fill="#6e7d70"/>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#536156"><text x="296" y="291">X adjustment · manual lock</text><text x="438" y="93">SENSOR POD</text><text x="401" y="145">OPTICAL PATH</text><text x="117" y="220">CARRIER RAIL</text><text x="266" y="191">CURVED REFLECTOR</text></g>
+  <text x="26" y="334" font-family="monospace" font-size="10" letter-spacing="1" fill="#7b867c">PASSIVE OPTICS STUDY · GEOMETRY / COATING / APERTURE TBD · NOT TO SCALE</text>
+</svg>

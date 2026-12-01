@@ -1,6 +1,6 @@
 # FORM / FIELD
 
-**A chair for seeing patterns.** An open research concept for modular sensing furniture, a repeatable home observation ritual, and a privacy-first data companion.
+**A chair for seeing patterns.** An open research concept for body-aware furniture, modular sensing, and a privacy-first data companion.
 
 > **Scope:** This repository contains concept design, a non-load-rated furniture study, and a synthetic-data interface mockup. It is not a medical device. It does not detect cancer, perform screening, diagnose, or provide therapy. Do not use it to make healthcare decisions or change recommended screening.
 
@@ -19,17 +19,27 @@ The static landing page is `index.html`. The companion app demo is embedded in t
 - A local-first companion for session metadata, region/layer coverage, and exportable research records.
 - CNC, additive manufacturing, and off-the-shelf electronics wherever suitable.
 
-“KAT scanner curve” is retained as a working module name from the original brief. Its expansion, sensing modality, performance requirements, and intended measurements are unknown and must be specified before hardware selection. It is not treated as an existing validated product.
+"KAT scanner curve" is retained as a working module name from the original brief. Its expansion, sensing modality, performance requirements, and intended measurements are unknown and must be specified before hardware selection. It is not treated as an existing validated product. Silicone elastomer is assumed for the gyroid; the internal chassis carries loads while the lattice remains a removable shell pending durability tests.
+
+The visual shows storage and accessory parking only. No infusion, catheter, feeding, liquid-delivery, alarm, or clinical-device control system is integrated with the chair. See [device boundaries](docs/device-boundaries.md).
 
 ## Project map
 
 | Path | Purpose |
 | --- | --- |
 | `index.html` | GitHub Pages landing page and app mockup |
-| `assets/chair-concept.png` | Concept render, not fabrication geometry |
+| `assets/chair-concept-v02.jpg` | Updated seated-figure human-factors concept render |
+| `assets/side-section.svg` | Side-section schematic |
+| `assets/layer-map.svg` | Front-view region and module map |
+| `assets/reflector-detail.svg` | Manual X-axis reflector carriage detail |
 | `docs/architecture.md` | System boundaries and data flow |
-| `docs/assembly.md` | Conceptual assembly sequence and drawing notes |
-| `docs/procurement.md` | Staged bill of materials and sourcing criteria |
+| `docs/assembly.md` | Datum, envelope targets, assembly concept, material schedule |
+| `docs/drawings.md` | Drawing index and detail-sheet requirements |
+| `docs/layer-map.md` | Body-layer and measurement-parameter register |
+| `docs/reflector-module.md` | Passive reflector concept and bench test plan |
+| `docs/device-boundaries.md` | Boundaries for third-party clinical devices |
+| `hardware/bom.csv` | Staged bill of materials |
+| `docs/procurement.md` | Candidate modules and sourcing gates |
 | `docs/data-and-privacy.md` | Data model, export, and privacy decisions |
 | `docs/safety-and-scope.md` | Non-clinical scope and research gates |
 | `docs/roadmap.md` | Milestones and evidence gates |
