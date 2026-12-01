@@ -1,0 +1,41 @@
+{
+  "schema": "form-field-research-session/0.1",
+  "record_status": "synthetic-example-only",
+  "clinical_interpretation": null,
+  "session": {
+    "session_id": "demo-0001",
+    "participant_code": "SYNTHETIC",
+    "started_at": "2026-12-01T14:42:00Z",
+    "timezone": "UTC",
+    "consent_protocol_id": null,
+    "posture_protocol": "seated-neutral-v0",
+    "garment_context": "not-recorded",
+    "environment": {
+      "ambient_temperature_c": null,
+      "ambient_illuminance_lux": null
+    }
+  },
+  "device": {
+    "device_id": "demo-device",
+    "hardware_revision": "concept-0.1",
+    "firmware_revision": null,
+    "calibration_artifact_id": null,
+    "calibrated_at": null
+  },
+  "layers": [
+    {
+      "region_code": "torso-front",
+      "coordinate_system": "device-local-v0",
+      "coverage_fraction": null,
+      "capture_status": "not-acquired",
+      "signals": [],
+      "quality_flags": ["synthetic-example", "no-human-data"]
+    }
+  ],
+  "export": {
+    "format": "JSON",
+    "created_at": "2026-12-01T14:42:00Z",
+    "user_reviewed": false,
+    "destination": null
+  }
+}
