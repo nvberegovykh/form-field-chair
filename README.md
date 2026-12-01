@@ -8,6 +8,7 @@
 
 - **Live site:** https://nvberegovykh.github.io/form-field-chair/
 - **Repository:** https://github.com/nvberegovykh/form-field-chair
+- **Energy / Field proposal:** https://nvberegovykh.github.io/energy-field-biogas/
 
 The static landing page is `index.html`. The companion app demo is embedded in the page and runs entirely in the browser. It contains synthetic data only; session actions update local interface state and do not upload or persist health data.
 
@@ -41,6 +42,7 @@ The visual shows storage and accessory parking only. No infusion, catheter, feed
 | `hardware/bom.csv` | Staged bill of materials |
 | `docs/procurement.md` | Candidate modules and sourcing gates |
 | `docs/pricing-estimate.md` | Sourced prototype budget bands and allowances |
+| `docs/funding-estimate.md` | Collection-wide pilot, tooling, inventory, and crowdfunding planning model |
 | `docs/data-and-privacy.md` | Data model, export, and privacy decisions |
 | `docs/safety-and-scope.md` | Non-clinical scope and research gates |
 | `docs/roadmap.md` | Milestones and evidence gates |
