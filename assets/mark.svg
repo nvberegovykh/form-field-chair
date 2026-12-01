@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M20 3 36 12v16l-16 9L4 28V12z" fill="none" stroke="#23352a" stroke-width="2"/><path d="M12 25V15l8 6 8-6v10" fill="none" stroke="#73866f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-labelledby="title">
+  <title id="title">Form / Field mark</title>
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="none" stroke="#23352a" stroke-width="1.6"/>
+  <path d="M12 28V12h10M12 19h9M27 12 17 28M22 28h7" fill="none" stroke="#23352a" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M25 12h4" fill="none" stroke="#778b78" stroke-width="2.2" stroke-linecap="square"/>
+</svg>
